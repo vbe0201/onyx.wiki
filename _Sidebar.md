@@ -1,4 +1,4 @@
 # Kernel
 
-- [Overview][overview]
-- [Kernel Image][kernel-image]
+- [Overview](overview)
+- [Kernel Image](kernel-image)
