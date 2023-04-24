@@ -9,6 +9,7 @@
 ## Kernel Mechanics
 
 - [Objects](objects)
+- [Threads and Processes](threads-and-processes)
 - [IPC](ipc)
 - [Scheduling](scheduling)
 - [Security](security)
