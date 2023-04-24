@@ -1,3 +1,3 @@
-The following explains the IPC model employed by Onyx for communication between processes.
+The following explains the implemented IPC model for communication between processes.
 
 TODO
