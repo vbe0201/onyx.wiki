@@ -1,6 +1,6 @@
 The Kernel Loader is a small program that accompanies the Kernel.
 
-It is intended to be executed on a single thread with interrupts disabled,
+Loader is intended to be executed on a single thread with interrupts disabled,
 this environment is set up by the Kernel prior to executing it.
 
 The Loader then needs to set up [Address Space Layout Randomization](https://en.wikipedia.org/wiki/Address_space_layout_randomization)
