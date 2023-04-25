@@ -4,7 +4,7 @@ Onyx consists of a microkernel as well as a small set of baked in initial proces
 necessary to boot the system, talk to hardware, and enable executing processes in it.
 
 The kernel is strictly designed to be minimal; what doesn't have to be in the kernel
-is not going to be in the kernel. This naturally leads to a very tiny kernel with
+is not going to be in the kernel. This naturally leads to a very tiny binary with
 only a few responsibilities:
 
 - Virtual memory management and protection.
