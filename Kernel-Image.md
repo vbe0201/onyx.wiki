@@ -48,8 +48,8 @@ The following ordered table details the layout of the `KernelMap` structure:
 
 ## Kernel Initial Processes
 
-| Type       | Description                                                    |
-|------------|----------------------------------------------------------------|
-| char[4]    | "KIP1" ASCII magic                                             |
-| u32        | Total number of KIPs in the segment                            |
-| (u32, u32) | `count` repetitions of KIP offset + byte size for each process |
+| Type       | Description                                                           |
+|------------|-----------------------------------------------------------------------|
+| char[4]    | "KIP1" ASCII magic                                                    |
+| u32        | Total number of KIPs in the segment                                   |
+| (u32, u32) | `count` repetitions of offset + size in bytes for each process binary |
