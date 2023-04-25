@@ -9,7 +9,7 @@ Changes to any of those components therefore require a recompilation of Onyx; ho
 any components in an image is not supported.
 
 This design has a lot of implications on the system and its capabilities, e.g. no requirements
-for a portable cross-process ABI for the KIPs.
+for a stable cross-process ABI for the KIPs.
 
 # Encoding
 
