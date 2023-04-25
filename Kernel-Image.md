@@ -2,7 +2,7 @@ The Onyx kernel ships in a platform-agnostic binary image format, which is docum
 
 # Rationale
 
-The kernel image encodes the Kernel, the Kernel Loader, and a set of Kernel Initial Processes
+The kernel image bundles the Kernel, the Kernel Loader, and a set of Kernel Initial Processes
 into a single, self-contained binary which can be executed directly after loading it into memory.
 
 Changes to any of those components therefore require a recompilation of Onyx; hot-swapping
